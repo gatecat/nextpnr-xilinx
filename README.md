@@ -1,5 +1,7 @@
 # nextpnr-xilinx
 
+**This fork is now archived in favour of the experimental Xilinx support in [upstream nextpnr](https://github.com/YosysHQ/nextpnr) which offers many improvements such as smaller databases and an electrostatic placer.**
+
 nextpnr is a open-source multi-architecture place-and-route framework
 aimed at real-world FPGA silicon. This is an experiment to integrate
 nextpnr with RapidWright, an open interface into Xilinx FPGAs, and 
